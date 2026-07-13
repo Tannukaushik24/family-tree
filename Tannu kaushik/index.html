@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Family Tree</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        display: flex;
+        justify-content: center;
+        padding: 30px;
+    }
+
+    .tree ul {
+        padding-top: 20px;
+        position: relative;
+        display: flex;
+        justify-content: center;
+    }
+
+    .tree li {
+        list-style: none;
+        text-align: center;
+        position: relative;
+        padding: 20px 10px 0 10px;
+    }
+
+    /* Connector Lines */
+    .tree li::before,
+    .tree li::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        right: 50%;
+        border-top: 2px solid #555;
+        width: 50%;
+        height: 20px;
+    }
+
+    .tree li::after {
+        right: auto;
+        left: 50%;
+        border-left: 2px solid #555;
+    }
+
+    .tree li:only-child::before,
+    .tree li:only-child::after {
+        display: none;
+    }
+
+    .tree li:first-child::before {
+        border: none;
+    }
+
+    .tree li:last-child::after {
+        border: none;
+    }
+
+    .tree ul ul::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 50%;
+        border-left: 2px solid #555;
+        width: 0;
+        height: 20px;
+    }
+
+    .person {
+        display: inline-block;
+        padding: 10px 20px;
+        border: 2px solid #4CAF50;
+        border-radius: 8px;
+        background: white;
+        font-weight: bold;
+        min-width: 100px;
+    }
+.anchor-text {
+    color: #4b2ca3;
+    font-weight: 700;
+    text-decoration: underline;
+    cursor: default;
+}
+</style>
+</head>
+<body>
+
+<div class="tree">
+    <ul>
+        <li>
+            <div class="person"><a href="#">Grandfather</a></div>
+            <ul>
+                <li>
+                    <div class="person"><a href="E:\New DM Batch\Family Tree Website\Father.html">Father</a></div>
+                    <ul>
+                        <li><div class="person"><a href="file:///E:/New%20DM%20Batch/TannuDM.html">You</a></div></li>
+                        <li><div class="person"><a href="file:///E:/New%20DM%20Batch/prambika.html">(view FB Profile)</a></a></div></li>
+                        <li><div class="person">prambika</div></li>
+                    </ul>
+                </li>
+                <li>
+                    <div class="person">Uncle</div>
+                    <ul>
+                        <li><div class="person">Cousin 1</div></li>
+                        <li><div class="person">Cousin 2</div></li>
+                    </ul>
+                </li>
+                <li>
+                    <div class="person">Aunt</div>
+                    <ul>
+                        <li><div class="person">Cousin 3</div></li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+    </ul>
+</div>
+
+</body>
+</html>
